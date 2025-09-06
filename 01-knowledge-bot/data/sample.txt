@@ -1,0 +1,39 @@
+Personal Knowledge Search Bot - Sample Document
+
+Introduction to Artificial Intelligence
+
+Artificial Intelligence (AI) is a broad field of computer science focused on creating intelligent machines that can perform tasks that typically require human intelligence. These tasks include learning, reasoning, problem-solving, perception, and language understanding.
+
+Machine Learning Fundamentals
+
+Machine learning is a subset of artificial intelligence that enables computers to learn and make decisions from data without being explicitly programmed for every task. It focuses on algorithms and statistical models that improve performance through experience.
+
+Types of Machine Learning
+
+1. Supervised Learning: Uses labeled training data to learn a mapping from inputs to outputs. Examples include classification and regression tasks.
+
+2. Unsupervised Learning: Finds patterns in data without labeled examples. Common techniques include clustering and dimensionality reduction.
+
+3. Reinforcement Learning: Learns through interaction with an environment, receiving rewards or penalties for actions taken.
+
+Natural Language Processing
+
+Natural Language Processing (NLP) is a field of AI that focuses on the interaction between computers and humans through natural language. It combines computational linguistics with machine learning to process and analyze large amounts of natural language data.
+
+Key applications include text classification, sentiment analysis, machine translation, question answering, and text summarization. Modern NLP systems often use transformer architectures and large language models.
+
+Deep Learning
+
+Deep learning is a subset of machine learning that uses neural networks with multiple layers to model and understand complex patterns in data. These networks are inspired by the structure and function of the human brain.
+
+Neural networks consist of input layers, hidden layers, and output layers. Each layer contains nodes (neurons) that process information using activation functions. The network learns by adjusting weights through backpropagation during training.
+
+Vector Databases and Embeddings
+
+Vector databases store and retrieve high-dimensional vectors (embeddings) that represent the semantic meaning of text, images, or other data. They enable similarity search and are crucial for modern AI applications like retrieval-augmented generation (RAG).
+
+Popular vector databases include FAISS, Pinecone, Weaviate, and Chroma. They use techniques like approximate nearest neighbor search to quickly find similar vectors in high-dimensional spaces.
+
+Conclusion
+
+This document provides a brief overview of key concepts in artificial intelligence, machine learning, natural language processing, and vector databases. These technologies form the foundation of modern AI systems and knowledge search applications.

@@ -1,0 +1,22 @@
+# Personal Knowledge Search Bot Dependencies
+# Core LangChain packages
+langchain>=0.1.0
+langchain-community>=0.0.20
+langchain-openai>=0.0.5
+
+# Local model support
+ollama>=0.1.0
+langchain-ollama>=0.3.0
+
+# Vector store and embeddings
+faiss-cpu>=1.7.4
+
+# Document processing
+pypdf>=3.17.0
+
+# Additional utilities
+python-dotenv>=1.0.0
+tqdm>=4.66.0
+
+# Optional: For creating sample PDFs (uncomment if needed)
+# reportlab>=4.0.0
